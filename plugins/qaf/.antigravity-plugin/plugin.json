@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "qaf",
   "displayName": "Qaf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search classical Arabic Islamic books in English or Arabic, read passages in context, and cite them by book, author and printed page.",
   "logo": "assets/logo-antigravity.svg",
   "suggestedPrompts": [
